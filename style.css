@@ -1,0 +1,33 @@
+.navbar-brand{
+     font-family: "Dancing Script", cursive;
+     margin-left: 100px;
+}
+
+.items{
+    margin-right: 120px;
+    
+}
+
+.carousel-item {
+  position: relative;
+}
+
+.carousel-caption-custom {
+  position: absolute;
+  top: 30%;
+  left: 180px;
+  transform: translateY(-50%);
+  text-align: left;
+  color: #fff;
+  z-index: 10;
+  max-width: 500px;
+}
+
+.carousel-caption-custom h1 {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.carousel-caption-custom p {
+  font-size: 1.2rem;
+}

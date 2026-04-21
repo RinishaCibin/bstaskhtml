@@ -5,14 +5,19 @@
         <!-- Required meta tags -->
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link rel="stylesheet" href="./style.css">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
 
         <!-- Bootstrap CSS v5.3.8 -->
         <link
             href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
             rel="stylesheet"
             integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
-            crossorigin="anonymous"
-        />
+            crossorigin="anonymous"/>
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Dancing+Script:wght@400..700&family=Playwrite+NO:wght@100..400&family=Playwrite+NZ+Guides&display=swap" rel="stylesheet">
+
 
          <script
             src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
@@ -22,43 +27,128 @@
     </head>
 
     <body>
-       <nav class="navbar navbar-expand-lg bg-body-tertiary">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="#">Navbar</a>
+       <nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+  <div class="container-fluid text-white">
+    <a class="navbar-brand " href="#">New profile</a>
+    <form class="d-flex">
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+    <div class="collapse navbar-collapse " id="navbarSupportedContent">
+      <div class="items" >
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0 text-white">
         <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="#">Home</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">Link</a>
-        </li>
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            Dropdown
-          </a>
-          <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#">Action</a></li>
-            <li><a class="dropdown-item" href="#">Another action</a></li>
-            <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item" href="#">Something else here</a></li>
-          </ul>
+          <a class="nav-link active" aria-current="page" href="#">HOME</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+          <a class="nav-link active" aria-current="page" href="#">ABOUT US</a>
         </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">SKILLS</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">EXPERIERCE</a>
+        </li><li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">PORTFOLIO</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">CONTACT US</a>
+        </li>
+        </div>
       </ul>
-      <form class="d-flex" role="search">
-        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
-        <button class="btn btn-outline-success" type="submit">Search</button>
-      </form>
+    </form>
+
+
+    </div>
+    
+  </div>
+  
+</nav>
+  <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+  
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"></button>
+  </div>
+
+  <div class="carousel-inner">
+
+    <!-- FIRST SLIDE (FIXED) -->
+    <div class="carousel-item active position-relative">
+      <img src="https://static.vecteezy.com/system/resources/thumbnails/040/890/255/small/ai-generated-empty-wooden-table-on-the-natural-background-for-product-display-free-photo.jpg"
+        class="d-block w-100" height="800px">
+
+      <div class="carousel-caption-custom">
+        <h1>UI/UX DEVELOPER</h1>
+        <p>I Develop Using Bootstrap Front-End Framework</p>
+      </div>
+    </div>
+
+    <!-- SECOND SLIDE -->
+    <div class="carousel-item">
+      <img src="https://i0.wp.com/picjumbo.com/wp-content/uploads/green-natural-background-with-wooden-surface-free-image.jpeg?w=2210&quality=70"
+        class="d-block w-100" height="800px">
+    </div>
+
+    <!-- THIRD SLIDE -->
+    <div class="carousel-item">
+      <img src="https://img.freepik.com/premium-photo/spring-beautiful-background-with-green-juicy-young-foliage-empty-wooden-table-nature-outdoor-natural-template-with-beauty-bokeh-sunlight_1028938-68444.jpg"
+        class="d-block w-100" height="800px">
+    </div>
+
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div>
+<div style="padding: 10px; text-align: center; height: 150px;">
+  <h2>I create beautiful responsive website,Yes I am a UX geek</h2>
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis repudiandae, 
+    id totam enim doloremque repellat recusandae molestias labore iusto quasi fugit neque!
+     Vel quos beatae qui doloribus nostrum cum aliquid? Lorem ipsum dolor sit amet consectetur, 
+     adipisicing elit. Laboriosam perspiciatis provident ad quis dolorum dolorem sed nemo culpa quae, et temporibus 
+     aliquid voluptatem assumenda natus voluptatum eligendi. Alias, minima veniam.</p>
+</div>
+
+<div class="container py-5 text-center bg-secondary">
+
+  <!-- Heading -->
+  <h3 class="fw-bold">I am Sam, a UI Designer & Developer</h3>
+  <p class="text-muted mb-5">Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+
+  <!-- Cards Row -->
+  <div class="row justify-content-center g-4">
+
+    <div class="col-md-3">
+      <div class="p-4 bg-light shadow-sm">
+        <div class="mb-3 fs-1">💻</div>
+        <h6>Responsive Design</h6> 
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="p-4 bg-light shadow-sm">
+        <div class="mb-3 fs-1">📄</div>
+        <h6>HTML5/CSS3 Dev</h6>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="p-4 bg-light shadow-sm">
+        <div class="mb-3 fs-1">💡</div>
+        <h6>JavaScript jQuery</h6>
+      </div>
     </div>
   </div>
-</nav>
-       
-    </body>
+</div>
+
+  </body>
 </html>
 
